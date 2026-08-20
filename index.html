@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Favorite Person ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #160009, #5c0019, #1a0008);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 85%;
+    max-width: 500px;
+    padding: 35px 25px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 25px;
+    box-shadow: 0 0 30px rgba(255,0,80,0.3);
+}
+
+h1 {
+    font-size: 34px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.heart {
+    font-size: 60px;
+    animation: beat 1s infinite;
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ff3366;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#message {
+    display: none;
+    margin-top: 25px;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="heart">❤️</div>
+
+    <h1>For My Favorite Person</h1>
+
+    <p>
+        I made this little place just for you.
+        Because sometimes words aren't enough to explain
+        how much someone means to you.
+    </p>
+
+    <button onclick="showMessage()">Open My Heart ❤️</button>
+
+    <div id="message">
+        <p>
+            I love you. ❤️
+        </p>
+
+        <p>
+            Thank you for being someone who means so much to me.
+            No matter how complicated life gets, I want you to know
+            that you have a very special place in my heart.
+        </p>
+
+        <p>
+            This little website is just a small reminder
+            that somewhere out there, someone is thinking about you
+            and smiling because you exist. ❤️
+        </p>
+
+        <h2>Forever special to me ❤️</h2>
+    </div>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
